@@ -1,0 +1,18 @@
+{
+  "name": "tchibo-homework",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui-lifecycle": "playwright test tests/ui-note-lifecycle.spec.js",
+    "test:auth-system": "playwright test tests/auth-system.spec.js",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://practice.expandtesting.com/notes/app/login"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.5"
+  }
+}
